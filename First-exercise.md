@@ -1,4 +1,3 @@
-# **First exercise**
 
 ## Overview
 
